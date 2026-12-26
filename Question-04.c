@@ -1,14 +1,13 @@
-#include<stdio.h>
+#include <stdio.h>
 int main()
 {
-    float radius, area;
-
-    printf("Enter radius: ");
-    scanf("%f", &radius);
-
-    area = 3.14 * radius *radius;
-
-    printf("Area of the circle is %.2f having the radius %2f", area,radius);
-
+    int a,b;
+    printf("Enter two number");
+    scanf("%d %d",&a,&b);
+    
+    a = a + b;
+    b = a - b;
+    a = a - b; 
+    printf("a=%d b=%d",a,b);
     return 0;
 }

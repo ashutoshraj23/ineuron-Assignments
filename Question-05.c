@@ -1,11 +1,23 @@
 #include <stdio.h>
-#include <string.h>
-
 int main()
 {
-  char str[] ="Hello World";
-  size_t length=strlen(str);
-  printf("\nLength of the string: %d\n",length);
+    int a;
+    int rem = 0, sum =0;
+    printf("Enter three digit number");
+    scanf("%d",&a);
+    rem =a%10;
+    a = a/10;
+    sum = sum + rem;
 
-  return 0;
+    rem =a%10;
+    a = a/10;
+    sum = sum + rem;
+
+    rem =a%10;
+    a = a/10;
+    sum = sum + rem;
+
+    printf("sum of the digits %d",sum);
+    return 0;
+
 }

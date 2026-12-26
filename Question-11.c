@@ -1,10 +1,15 @@
 #include <stdio.h>
 int main()
 {
-    int hour, minute;
+    int number, digit, result;
 
-    printf("Enter time (HH:MM):");
-    scanf("%d:%d", &hour, &minute);
-    printf("%02d Hour and %02d Minute", hour, minute);
+    printf("Enter a number :");
+    scanf("%d", &number);
+
+    printf("Enter a digit to append :");
+    scanf("%d", &digit);
+    
+    result = (number * 10) + digit;
+    printf("result is : %d\n", result);
     return 0;
 }

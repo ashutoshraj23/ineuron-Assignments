@@ -1,6 +1,10 @@
 #include <stdio.h>
 int main()
 {
-    printf("\"Hello , Amit Kumar\"");
+    char a;
+    printf("Enter a character");
+    scanf("%c", &a);
+    printf("%d",a);
     return 0;
+
 }

@@ -1,8 +1,10 @@
 #include <stdio.h>
 int main()
 {
-    int x = printf("ineuron");
-    printf("%d",x);
+    float inr , usd;
+    printf("Enter ammount in INR: ");
+    scanf("%f", &inr);
+    usd = inr / 76.23;
+    printf("Ammount in USD: %.2f\n", usd);
     return 0;
 }
-// Output ineuron7
